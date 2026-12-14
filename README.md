@@ -128,7 +128,8 @@ An all-in-one Discord server management bot designed to simplify server administ
 - Bilingual messages (ID/EN).
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </div>
 
 [**View Repository →**](https://github.com/Yuuzaann/yorozu-discord-bot)
@@ -152,8 +153,8 @@ A lightweight WhatsApp automation bot built with Baileys, focused on media utili
 - Automatic reconnection and temporary file cleanup.
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
-<img src="https://img.shields.io/badge/Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Baileys" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Baileys-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys" />
 </div>
 
 [**View Repository →**](https://github.com/Yuuzaann/yorozu-whatsapp-bot)
