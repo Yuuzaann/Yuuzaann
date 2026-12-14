@@ -127,9 +127,9 @@ All-in-one server management bot. One command builds an entire, correctly-permis
 
 <div align="center">
 
-**Dreamscape** is a place for gaming, sharing projects, anime & manga discussions, and learning tech together.
+**Afterglow** is a place for gaming, sharing projects, anime & manga discussions, and learning tech together.
 
-<a href="https://discord.gg/G7QuBuraw3">
+<a href="https://discord.gg/g7PfRMVcwa">
 <img src="https://img.shields.io/badge/Join%20Dreamscape-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 
@@ -145,7 +145,7 @@ All-in-one server management bot. One command builds an entire, correctly-permis
 <a href="https://www.instagram.com/Sadutzz_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://www.tiktok.com/@yuuzaann_"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 <a href="https://x.com/Yuuzaan_"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://discord.gg/G7QuBuraw3"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="https://discord.gg/g7PfRMVcwa"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 
 </div>
 
