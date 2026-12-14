@@ -219,9 +219,6 @@ A place to hang out, exchange ideas, and grow together.
 
 <div align="center">
 
-<a href="https://github.com/Yuuzaann">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 <a href="https://www.instagram.com/Sadutzz_/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
